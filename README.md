@@ -4,31 +4,37 @@
   <img src="https://www.tekkiwebsolutions.com/wp-content/uploads/Bhavya-AI-e1776079451584.png" alt="Bhavya Banner" />
 </p>
 
-<h3 align="center">🚀 AI Python Developer | LLM Engineer | Automation Specialist</h3>
+<h3 align="center">🚀 Full-stack AI developer | Claude, GPT, Gemini • RAG • n8n automation | 7+ years building AI systems that run on their own</h3>
 
 ---
 
 ## 💡 About Me  
-💻 5+ years of experience in Python & backend development  
-🤖 Specialized in LLMs, GPT, LangChain & AI automation  
+💻  7+ years of experience in Python, backend and full-stack development  
+🤖 Specialized in LLMs (Claude, GPT, Gemini), RAG, AI agents and automation  
 ⚡ I build scalable, production-ready systems  
-🌍 Available for global collaboration  
+🌍 Available for global collaboration (US and European time zones)  
 
 ---
 
 ## 🚀 What I Do  
-- 🤖 AI Chatbots & Assistants (GPT, LangChain, LLaMA, Gemini)  
-- ⚙️ Workflow Automation & Data Pipelines  
-- 🌐 Backend Development (Django, Flask, FastAPI)  
-- 🕸️ Web Scraping (Scrapy, Selenium, BeautifulSoup)  
+- 🤖 AI Agents, Chatbots & RAG Systems (Claude, GPT, Gemini, LangChain, LLaMA)
+- 📞 Voice AI Receptionists that answer calls and book appointments
+- ⚙️ Workflow Automation (n8n, Make, Zapier) & Data Pipelines  
+- 🌐 Backend Development (Django, Flask, FastAPI) & API Integrations  
+- 🕸️ Web Scraping (Playwright, Puppeteer, Scrapy, Selenium) with Live Dashboards
+- 📃 Document AI (reading W-2 and 1099 forms and similar documents)
 - 🔗 API Development & Integrations  
 
 ---
 
 ## 📈 Impact  
-- 🚀 Increased revenue by **5x–10x using AI solutions**  
-- ⚡ Reduced manual work by **35%**  
-- 📊 Improved efficiency by **80%**  
+- 🤖 AI Agents, Chatbots & RAG Systems (Claude, GPT, Gemini, LangChain, LLaMA)
+- 📧 Built AI email automation that sorts and labels inboxes
+- 📊 Turned scattered spreadsheets into live dashboards
+- 🏗️ Delivered across construction, e-commerce, fintech, logistics, healthcare and clinics, legal services, and field work
+- 🚀 Increased revenue by **5x–10x using AI solutions**
+- 📊 Improved efficiency by **80%**
+- ⚡ Reduced manual work by **35%**
 
 ---
 
